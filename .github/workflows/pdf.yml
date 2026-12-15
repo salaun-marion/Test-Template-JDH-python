@@ -9,7 +9,6 @@ permissions:
 jobs:
   generate-pdf:
     runs-on: ubuntu-latest
-    needs: check-if-article-md-exists
 
     steps:
       - name: Checkout article Repository
