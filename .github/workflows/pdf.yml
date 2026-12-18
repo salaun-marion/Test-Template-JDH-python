@@ -8,7 +8,7 @@ permissions:
 
 jobs:
   generate-pdf:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
 
     steps:
       - name: Checkout article Repository
@@ -55,7 +55,7 @@ jobs:
           retention-days: 7
 
   create-pull-request:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     needs: generate-pdf
     permissions:
       contents: write
