@@ -31,7 +31,7 @@ jobs:
       - name: Install Typst
         uses: typst-community/setup-typst@v5
         with:
-          typst-version: 1.15.x
+          typst-version: 0.15.x
 
       - name: Checkout jdh-typst-template repository
         uses: actions/checkout@v4
