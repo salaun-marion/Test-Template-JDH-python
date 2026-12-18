@@ -23,7 +23,7 @@ jobs:
           node-version: 24
 
       - name: Install jdh-cli
-        run: npm install -g jdh-cli@1.0.1
+        run: npm install -g jdh-cli@1.0.2
 
       - name: Install MyST
         run: npm install -g mystmd@1.10.x
