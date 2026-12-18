@@ -41,10 +41,10 @@ jobs:
           ref: v0.1.0
 
       - name: Create _improved directory
-        run: jdh-cli article.md
+        run: node "$(npm root -g)/jdh-cli/dist/jdh-cli.cjs" article.md
 
       - name: Create article.pdf inside _improved
-        run: jdh-cli build --template "$GITHUB_WORKSPACE/jdh-typst-template"
+        run: node "$(npm root -g)/jdh-cli/dist/jdh-cli.cjs" build --template "$GITHUB_WORKSPACE/jdh-typst-template"
 
       - name: Save the _improved directory
         uses: actions/upload-artifact@v7
